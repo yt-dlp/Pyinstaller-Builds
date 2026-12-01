@@ -24,3 +24,7 @@ pyflakes = [
 
 [tool.uv]
 exclude-newer = "7 days"
+
+[tool.uv.exclude-newer-package]
+pip = false
+uv = false
