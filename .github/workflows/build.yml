@@ -53,15 +53,6 @@ jobs:
               'wheel_tag': 'win_amd64',
               'platform': 'Windows-64bit-intel',
           }, {
-              'name': 'x86',
-              'runner': 'windows-2025',
-              'environment': 'MINGW32',
-              'prefix': 'mingw-w64-i686',
-              'arch': '32bit',
-              'compiler': 'gcc',
-              'wheel_tag': 'win32',
-              'platform': 'Windows-32bit-intel',
-          }, {
               'name': 'arm64',
               'runner': 'windows-11-arm',
               'environment': 'CLANGARM64',
